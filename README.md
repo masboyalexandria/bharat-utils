@@ -6,7 +6,7 @@
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
 
-Languages: English
+Languages: English · [मराठी](README.mr.md)
 
 > 🙌 **First-time contributors welcome!** Every function below is a small, self-contained [good first issue](https://github.com/Yogeshwaran73/bharat-utils/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22). Most take 10–20 minutes. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
